@@ -1,0 +1,132 @@
+LastTimeStamp when CronJob executed for Nieblestim Server: Feb 17 08:12:01
+LastTimeStamp when CronJob executed for Chiobu Server: Feb 17 08:18:01
+Wrapper Parameter Check Passed for Nieblestim Server: yes
+Replication Function Started for Nieblestim Server: yes
+Uploading Status for  ts_hourly table in nieblestim database for the 0 th date :OK(20250217)
+Uploading Status for  ts_daily table in nieblestim database for the 0 th date :OK(20250217)
+Uploading Status for  ts_hourly table in nieblestim database for the 1 th date :OK(20250216)
+Uploading Status for  ts_daily table in nieblestim database for the 1 th date :OK(20250216)
+Uploading Status for  ts_hourly table in nieblestim database for the 2 th date :OK(20250215)
+Uploading Status for  ts_daily table in nieblestim database for the 2 th date :OK(20250215)
+Uploading Status for  ts_hourly table in nieblestim database for the 3 th date :OK(20250214)
+Uploading Status for  ts_daily table in nieblestim database for the 3 th date :OK(20250214)
+Uploading Status for  ts_hourly table in nieblestim database for the 4 th date :OK(20250213)
+Uploading Status for  ts_daily table in nieblestim database for the 4 th date :OK(20250213)
+Uploading Status for  ts_hourly table in nieblestim database for the 5 th date :OK(20250212)
+Uploading Status for  ts_daily table in nieblestim database for the 5 th date :OK(20250212)
+Uploading Status for  ts_hourly table in nieblestim database for the 6 th date :OK(20250211)
+Uploading Status for  ts_daily table in nieblestim database for the 6 th date :OK(20250211)
+Data uploaded for ts_hourly table in nieblestim database for the 0 th date :OK(20250217)
+Data uploaded for ts_daily table in nieblestim database for the 0 th date :OK(20250217)
+Data uploaded for ts_hourly table in nieblestim database for the 1 th date :OK(20250216)
+Data uploaded for ts_daily table in nieblestim database for the 1 th date :OK(20250216)
+Data uploaded for ts_hourly table in nieblestim database for the 2 th date :OK(20250215)
+Data uploaded for ts_daily table in nieblestim database for the 2 th date :OK(20250215)
+Data uploaded for ts_hourly table in nieblestim database for the 3 th date :OK(20250214)
+Data uploaded for ts_daily table in nieblestim database for the 3 th date :OK(20250214)
+Data uploaded for ts_hourly table in nieblestim database for the 4 th date :OK(20250213)
+Data uploaded for ts_daily table in nieblestim database for the 4 th date :OK(20250213)
+Data uploaded for ts_hourly table in nieblestim database for the 5 th date :OK(20250212)
+Data uploaded for ts_daily table in nieblestim database for the 5 th date :OK(20250212)
+Data uploaded for ts_hourly table in nieblestim database for the 6 th date :OK(20250211)
+Data uploaded for ts_daily table in nieblestim database for the 6 th date :OK(20250211)
+Replication Function Finished for Nieblestim Server: yes
+Wrapper Parameter Check Passed for Chiobu Server: yes
+Replication Function Started for Chiobu Server: yes
+Uploading Status for  ts_hourly table in chiobu database for the 0 th date :OK(20250217)
+Uploading Status for  ts_daily table in chiobu database for the 0 th date :OK(20250217)
+Uploading Status for  ts_hourly table in chiobu database for the 1 th date :OK(20250216)
+Uploading Status for  ts_daily table in chiobu database for the 1 th date :OK(20250216)
+Uploading Status for  ts_hourly table in chiobu database for the 2 th date :OK(20250215)
+Uploading Status for  ts_daily table in chiobu database for the 2 th date :OK(20250215)
+Uploading Status for  ts_hourly table in chiobu database for the 3 th date :OK(20250214)
+Uploading Status for  ts_daily table in chiobu database for the 3 th date :OK(20250214)
+Uploading Status for  ts_hourly table in chiobu database for the 4 th date :OK(20250213)
+Uploading Status for  ts_daily table in chiobu database for the 4 th date :OK(20250213)
+Uploading Status for  ts_hourly table in chiobu database for the 5 th date :OK(20250212)
+Uploading Status for  ts_daily table in chiobu database for the 5 th date :OK(20250212)
+Uploading Status for  ts_hourly table in chiobu database for the 6 th date :OK(20250211)
+Uploading Status for  ts_daily table in chiobu database for the 6 th date :OK(20250211)
+Data uploaded for ts_hourly table in chiobu database for the 0 th date :OK(20250217)
+Data uploaded for ts_daily table in chiobu database for the 0 th date :OK(20250217)
+Data uploaded for ts_hourly table in chiobu database for the 1 th date :OK(20250216)
+Data uploaded for ts_daily table in chiobu database for the 1 th date :OK(20250216)
+Data uploaded for ts_hourly table in chiobu database for the 2 th date :OK(20250215)
+Data uploaded for ts_daily table in chiobu database for the 2 th date :OK(20250215)
+Data uploaded for ts_hourly table in chiobu database for the 3 th date :OK(20250214)
+Data uploaded for ts_daily table in chiobu database for the 3 th date :OK(20250214)
+Data uploaded for ts_hourly table in chiobu database for the 4 th date :OK(20250213)
+Data uploaded for ts_daily table in chiobu database for the 4 th date :OK(20250213)
+Data uploaded for ts_hourly table in chiobu database for the 5 th date :OK(20250212)
+Data uploaded for ts_daily table in chiobu database for the 5 th date :OK(20250212)
+Data uploaded for ts_hourly table in chiobu database for the 6 th date :OK(20250211)
+Data uploaded for ts_daily table in chiobu database for the 6 th date :OK(20250211)
+Replication Function Finished for Chiobu Server: yes
+The Date is 20250217 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250217.sql with a  Row Count of 739 is on the origination side
+The Date is 20250216 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250216.sql with a  Row Count of 820 is on the origination side
+The Date is 20250215 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250215.sql with a  Row Count of 783 is on the origination side
+The Date is 20250214 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250214.sql with a  Row Count of 807 is on the origination side
+The Date is 20250213 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250213.sql with a  Row Count of 828 is on the origination side
+The Date is 20250212 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250212.sql with a  Row Count of 863 is on the origination side
+The Date is 20250211 and the  File location is /opt/sql_dump/nieblestim_ts_daily_20250211.sql with a  Row Count of 855 is on the origination side
+The Date is 20250217 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250217.sql with a  Row Count of 9380 is on the origination side
+The Date is 20250216 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250216.sql with a  Row Count of 26819 is on the origination side
+The Date is 20250215 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250215.sql with a  Row Count of 26592 is on the origination side
+The Date is 20250214 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250214.sql with a  Row Count of 28277 is on the origination side
+The Date is 20250213 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250213.sql with a  Row Count of 29094 is on the origination side
+The Date is 20250212 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250212.sql with a  Row Count of 28567 is on the origination side
+The Date is 20250211 and the  File location is /opt/sql_dump/nieblestim_ts_hourly_20250211.sql with a  Row Count of 26460 is on the origination side
+The Date is 20250217 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250217.sql with a  Row Count of 495 is on the origination side
+The Date is 20250216 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250216.sql with a  Row Count of 548 is on the origination side
+The Date is 20250215 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250215.sql with a  Row Count of 497 is on the origination side
+The Date is 20250214 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250214.sql with a  Row Count of 520 is on the origination side
+The Date is 20250213 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250213.sql with a  Row Count of 572 is on the origination side
+The Date is 20250212 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250212.sql with a  Row Count of 527 is on the origination side
+The Date is 20250211 and the  File location is /opt/sql_dump/chiobu_ts_daily_20250211.sql with a  Row Count of 576 is on the origination side
+The Date is 20250217 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250217.sql with a  Row Count of 5851 is on the origination side
+The Date is 20250216 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250216.sql with a  Row Count of 16390 is on the origination side
+The Date is 20250215 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250215.sql with a  Row Count of 15892 is on the origination side
+The Date is 20250214 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250214.sql with a  Row Count of 16604 is on the origination side
+The Date is 20250213 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250213.sql with a  Row Count of 15781 is on the origination side
+The Date is 20250212 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250212.sql with a  Row Count of 14308 is on the origination side
+The Date is 20250211 and the  File location is /opt/sql_dump/chiobu_ts_hourly_20250211.sql with a  Row Count of 14839 is on the origination side
+Chiobu Database for the ts_daily table of the Date 20250217 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250217 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250216 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250216 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250215 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250215 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250214 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250214 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250213 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250213 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250212 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250212 Row wise Count match is SAME
+Chiobu Database for the ts_daily table of the Date 20250211 Row wise Count match is SAME
+Nieblestim Database for the ts_daily table of the Date 20250211 Row wise Count match is SAME
+Total  Row Count  for ts_daily Table for Chiobu on Destination Side: 3735
+Total  Row Count  for ts_daily Table for Chiobu on Origination Side: 3735
+Total  Row Count  for ts_daily Table for Nieblestim on Destination Side: 5695
+Total  Row Count  for ts_daily Table for Nieblestim on Origination Side: 5695
+Chiobu Migration Status for ts_daily table: GOOD
+Nieblestim Migration Status for ts_daily table: GOOD
+Chiobu Database for the ts_hourly table of the Date  20250217 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250217 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250216 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250216 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250215 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250215 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250214 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250214 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250213 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250213 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250212 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250212 Row wise Count match is LAGGING
+Chiobu Database for the ts_hourly table of the Date  20250211 Row wise Count match is LAGGING
+Nieblestim Database for the ts_hourly table of the Date 20250211 Row wise Count match is LAGGING
+Total  Row Count  for ts_hourly Table for Chiobu on Destination Side: 103434
+Total  Row Count  for ts_hourly Table for Chiobu on Origination Side: 103400
+Total  Row Count  for ts_hourly Table for Nieblestim on Destination Side: 180944
+Total  Row Count  for ts_hourly Table for Nieblestim on Origination Side: 180884
+Chiobu Migration Status for ts_hourly table: FINE
+Nieblestim Migration Status for ts_hourly table: FINE
